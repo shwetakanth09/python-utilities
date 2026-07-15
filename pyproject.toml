@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "python-utilities"
+version = "1.0.0"
+description = "Collection of reusable Python utility modules"
+authors = [{ name = "Shweta Kanth", email = "shwetakanth5@gmail.com" }]
+license = { text = "MIT" }
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.flake8]
+max-line-length = 100
+ignore = ["E402", "W503"]
